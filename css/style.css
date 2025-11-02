@@ -1,0 +1,197 @@
+/* Import a professional Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+/* --- LIVE COLOR PALETTE --- */
+:root {
+    --bs-primary: #0097A7; /* A vibrant, professional teal */
+    --bs-primary-rgb: 0, 151, 167;
+    --bs-dark: #212529;
+    --bs-light: #f8f9fa;
+}
+
+/* Customizing Bootstrap Primary Color */
+.bg-primary {
+    background-color: var(--bs-primary) !important;
+}
+
+.text-primary {
+    color: var(--bs-primary) !important;
+}
+
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.btn-primary:hover {
+    background-color: #007a8a; /* A slightly darker shade of the new teal */
+    border-color: #007a8a;
+}
+
+.bi-check-circle.text-primary {
+    color: var(--bs-primary) !important;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    /* Offset for the fixed navbar */
+    padding-top: 56px; 
+}
+
+/* Navigation Bar */
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #fff !important;
+    font-weight: 700;
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 56px); /* Full height minus navbar */
+    min-height: 450px;
+    /* UPDATED: Added a professional gradient */
+    background: linear-gradient(135deg, var(--bs-primary), #005f6b); 
+    position: relative;
+    overflow: hidden;
+}
+
+/* Optional: Add a subtle overlay */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.hero-section .container {
+    position: relative; /* Ensure content is above the overlay */
+}
+
+.btn-outline-light {
+    border-width: 2px;
+    font-weight: 700;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: var(--bs-primary);
+}
+
+/* Section Title Styling */
+.section-title {
+    text-align: center;
+    font-weight: 700;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    color: var(--bs-dark);
+}
+
+/* Modern underline effect for section titles */
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: var(--bs-primary);
+    margin: 0.5rem auto 0;
+}
+
+/* White title for dark sections */
+.section-title.text-white::after {
+    background-color: #fff;
+}
+
+/* Card Styling */
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Contact Section */
+#contact a {
+    transition: opacity 0.3s;
+}
+
+#contact a:hover {
+    opacity: 0.8;
+}
+
+/* Footer */
+.bg-dark {
+    background-color: var(--bs-dark) !important;
+}
+
+/* New style for the profile picture */
+.profile-picture {
+    width: 200px; 
+    height: 200px;
+    object-fit: cover; /* This crops the image to fit the circle */
+    border-radius: 50%; /* Makes the image a circle */
+    border: 5px solid #fff; /* Adds a white border */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Adds a soft shadow */
+}
+
+/* --- Download CV Button Styles --- */
+
+/* Hero Section Download Button (White button, teal text) */
+.hero-section .btn-light {
+    color: var(--bs-primary) !important; /* Force the text to be your primary teal color */
+    font-weight: 700;
+    padding: 0.75rem 1.5rem; /* Match the .btn-lg from the other button */
+    transition: all 0.3s ease;
+}
+
+.hero-section .btn-light:hover {
+    background-color: #fff;
+    opacity: 0.9;
+}
+
+/* About Section Download Button (Teal button, white text) */
+#about .btn-primary {
+    font-weight: 700;
+    padding: 0.75rem 1.5rem; /* Make it a bit larger */
+    transition: all 0.3s ease;
+}
+
+#about .btn-primary:hover {
+    transform: translateY(-2px); /* Add a slight "lift" on hover */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* --- Progress Bar --- */
+/* This makes the corners rounded */
+.progress {
+    border-radius: 5px;
+}
+
+.progress-bar {
+    border-radius: 5px;
+}
